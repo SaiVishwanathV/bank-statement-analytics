@@ -1,0 +1,9 @@
+data/
+*.csv
+*.db
+*.pbix
+*.xlsx
+*.xls
+*.pdf
+lebel.py
+label.py
