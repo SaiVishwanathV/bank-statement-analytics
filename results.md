@@ -65,6 +65,3 @@ Ran 20 queries in SQLite. Self transfers and investments are excluded (except in
 - Money in includes transfers from people, so it is not all income.
 - Weekday and yearly comparisons are affected by a few large payments.
 - Two ₹6,500 payments may be wrongly categorised (to be checked).
-
-## Next step
-Build the Power BI dashboard from `data/categorised.csv`.
